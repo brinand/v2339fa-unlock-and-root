@@ -1,0 +1,8 @@
+> **归档说明**：本文件是 2026-12-03 项目工作目录中 `lk_b_unlock_2026-12-03/verify/lk_b_unlock.img.verify.log` 的副本，由装配脚本原样复制；仅把设备序列号替换为 `<SERIAL>`、本机用户目录替换为 `%USERPROFILE%`。文中的证据分级标记（【实测】【静态】【仿真】【推断】）与原始路径引用均未改动，原始路径与仓库目录的对应关系见 [provenance.md](provenance.md)。
+
+=== lk_b_unlock.img  a2df1c8f043a3c26faf1bde1e096c2f2161a38cf8af548f6738c7f83fef1a514
+-- preloader verifier (lk_slotmeta_2026-12-03/preloader_a_used.bin)
+bl2_ext  orig               cert_verify=0x0          img_auth=0x0 abort=None reads=8 logs=['ok\n', '[%s] img auth ok\n']
+lk       orig               cert_verify=0x0          img_auth=0x0 abort=None reads=5 logs=['ok\n', '[%s] img auth ok\n']
+-- bl2_ext verifier (lk_slotmeta_2026-12-03/bl2_ext.bin)
+lk       orig               chain=0x0        hdr=0x0        img=0x0        abort=None reads=4 logs=['[%s] %s cert chain vfy pass\n', '[%s] image %s header auth pass\n', '[%s] image %s auth pass\n']

@@ -1,0 +1,42 @@
+{
+ "source_size": 16777216,
+ "target": "lk",
+ "patches": [
+  {
+   "name": "seed_auth_zero",
+   "sub_image": "lk",
+   "data_offset": 403088,
+   "old": "fd7bbda9fc5701a9",
+   "new": "00008052c0035fd6"
+  }
+ ],
+ "header_hash": "b9afb294379c81e2d387f8e8105f781c6583e875554b1b8053b8501843a2af8f",
+ "image_hash": "69f53195fdd1cc5247e15bfde2406e274b56fbcb04ef16f741d125a20b88dde9",
+ "cert2_offset": 1068512,
+ "cert2_len_old": 997,
+ "cert2_len_new": 1087,
+ "growth": 80,
+ "sub_images": {
+  "lk": {
+   "hdr": 0,
+   "dsize": 1065744
+  },
+  "bl2_ext": {
+   "hdr": 1070112,
+   "dsize": 747640
+  },
+  "aee": {
+   "hdr": 1822048,
+   "dsize": 1088448
+  },
+  "lk_main_dtb": {
+   "hdr": 2914784,
+   "dsize": 446743
+  },
+  "lk_dtbo": {
+   "hdr": 3365824,
+   "dsize": 260543
+  }
+ },
+ "sha256": "a2df1c8f043a3c26faf1bde1e096c2f2161a38cf8af548f6738c7f83fef1a514"
+}

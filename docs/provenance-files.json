@@ -1,0 +1,1276 @@
+{
+ "fork_head": "1f88d4e3e7a4034ae72d178a53e548f3e6e8dbb3",
+ "fork_head_note": "exploit/ was taken at e694e8b; 1f88d4e only adds the four files now under ksu/ (timer.c and the rest of exploit/ are unchanged)",
+ "note": "source paths are relative to the original project directory; an empty source means the file was written in this repository; sha256 values are of the source file and of the file now in this repository",
+ "files": [
+  {
+   "dest": "exploit/timer.c",
+   "source": "research_fetch/src/yk_cve-2026-98260/timer/timer.c",
+   "source_sha256": "a6a20276d8dc8c976fa98d01743b2a9e1d469143d628938639b63d95e82f9639",
+   "dest_sha256": "81fcf3b77e9338c17bacf43bd5b039f60ebfd5646330d2f25adc89ba188cdfbe",
+   "bytes": 119109,
+   "change": "modified",
+   "note": "comments only: development development step numbers reworded; the compiled timer still matches the reference hash in build.sh"
+  },
+  {
+   "dest": "exploit/kbuilds.h",
+   "source": "research_fetch/src/yk_cve-2026-98260/timer/kbuilds.h",
+   "source_sha256": "215aee6662c1bed0f3cdbedefc4e31fb59ba5f907e145f00a57a6db9d0703179",
+   "dest_sha256": "215aee6662c1bed0f3cdbedefc4e31fb59ba5f907e145f00a57a6db9d0703179",
+   "bytes": 4825,
+   "change": "verbatim",
+   "note": ""
+  },
+  {
+   "dest": "exploit/kbuilds/6.1.138-android14-11-g7b9e94e37cfa-mi.h",
+   "source": "research_fetch/src/yk_cve-2026-98260/timer/kbuilds/6.1.138-android14-11-g7b9e94e37cfa-mi.h",
+   "source_sha256": "adcd2af5a69bc152b2481c1ba71e8cb5828c55d07685ddfc7072098edd0322d1",
+   "dest_sha256": "adcd2af5a69bc152b2481c1ba71e8cb5828c55d07685ddfc7072098edd0322d1",
+   "bytes": 495,
+   "change": "verbatim",
+   "note": ""
+  },
+  {
+   "dest": "exploit/kbuilds/6.1.57-android14-11-v2339fa.h",
+   "source": "research_fetch/src/yk_cve-2026-98260/timer/kbuilds/6.1.57-android14-11-v2339fa.h",
+   "source_sha256": "2eae4e3b28c5aa64811fbd2135afef1e0d9569c4d555237c3f154dc6d9160f92",
+   "dest_sha256": "2eae4e3b28c5aa64811fbd2135afef1e0d9569c4d555237c3f154dc6d9160f92",
+   "bytes": 1259,
+   "change": "verbatim",
+   "note": ""
+  },
+  {
+   "dest": "exploit/kbuilds/6.12.69-android16-6-g242e1a07f878-ab15865446-4k.h",
+   "source": "research_fetch/src/yk_cve-2026-98260/timer/kbuilds/6.12.69-android16-6-g242e1a07f878-ab15865446-4k.h",
+   "source_sha256": "5cb7d85a7802cc44de711d016d30edb00beadad625d97a378f1929c59d992c12",
+   "dest_sha256": "5cb7d85a7802cc44de711d016d30edb00beadad625d97a378f1929c59d992c12",
+   "bytes": 525,
+   "change": "verbatim",
+   "note": ""
+  },
+  {
+   "dest": "exploit/kbuilds/6.12.69-android16-6-g5fd39602326e-ab16372235-4k.h",
+   "source": "research_fetch/src/yk_cve-2026-98260/timer/kbuilds/6.12.69-android16-6-g5fd39602326e-ab16372235-4k.h",
+   "source_sha256": "dcf6aeb39517cbb3c61314e91aa5e4986ac68796a1bff3f3fcb769575c07ffe5",
+   "dest_sha256": "dcf6aeb39517cbb3c61314e91aa5e4986ac68796a1bff3f3fcb769575c07ffe5",
+   "bytes": 525,
+   "change": "verbatim",
+   "note": ""
+  },
+  {
+   "dest": "exploit/kbuilds/6.6.118-android15-8-gf72a02f47f4b-abogki551678766-4k.h",
+   "source": "research_fetch/src/yk_cve-2026-98260/timer/kbuilds/6.6.118-android15-8-gf72a02f47f4b-abogki551678766-4k.h",
+   "source_sha256": "9b4736c67ca31cc00debbf38c2e66c22c844d696784ce31dd855e8caabb366b3",
+   "dest_sha256": "9b4736c67ca31cc00debbf38c2e66c22c844d696784ce31dd855e8caabb366b3",
+   "bytes": 540,
+   "change": "verbatim",
+   "note": ""
+  },
+  {
+   "dest": "exploit/README.upstream.md",
+   "source": "research_fetch/src/yk_cve-2026-98260/README.md",
+   "source_sha256": "51cb50778e74a3b340b72bf4374e9f23048b946a1d506c2cd051164923edbfc7",
+   "dest_sha256": "0a0134861dc2ae17865c2e820f3f20d6dfc5da99a51a98523cce4d9234489f16",
+   "bytes": 4382,
+   "change": "modified",
+   "note": "one archive note added on top; its two root-relative links (LICENSE, tools/extract/LICENSE) point at this repository's paths"
+  },
+  {
+   "dest": "exploit/ksu_stage/ffskick.c",
+   "source": "research_fetch/src/yk_cve-2026-98260/timer/ksu_stage/ffskick.c",
+   "source_sha256": "0e4368b810e4ffe2aca11f9a63e0fc8a22fcab98430ce1cd65da10fea7b109d2",
+   "dest_sha256": "f7c6abf169fce23f3303d30d0f807fdeee52a91ec805f8a92e41fc8ad91bcb8a",
+   "bytes": 4063,
+   "change": "modified",
+   "note": "comments only: session number reworded; the compiled ffskick still matches the reference hash"
+  },
+  {
+   "dest": "exploit/ksu_stage/ksu_bin/setprop",
+   "source": "research_fetch/src/yk_cve-2026-98260/timer/ksu_stage/ksu_bin/setprop",
+   "source_sha256": "0d7855755bef5a16c9f5b820200e62d35fe1c0c6901b7b7692b792921c22975e",
+   "dest_sha256": "0d7855755bef5a16c9f5b820200e62d35fe1c0c6901b7b7692b792921c22975e",
+   "bytes": 752,
+   "change": "verbatim",
+   "note": ""
+  },
+  {
+   "dest": "exploit/ksu_stage/ksu_stage.sh",
+   "source": "kr_98260/build/ksu_stage.sh",
+   "source_sha256": "9aac86d25e0dbf2e7490565e02a684f3d4f66479dfdfdf5dcc66b7c0f739b015",
+   "dest_sha256": "c55b00db77b108281217c63de29d590338fab5341e0fb5ffb3dfd24e0d44635c",
+   "bytes": 9513,
+   "change": "modified",
+   "note": "v9 (v8 + --allow-shell) as used; comments only: development step numbers reworded - the file pushed to the device hashed 9aac86d2…, behaviour identical"
+  },
+  {
+   "dest": "tools/extract/Cargo.lock",
+   "source": "research_fetch/src/yk_cve-2026-98260/tools/extract/Cargo.lock",
+   "source_sha256": "aab6d8b6809c1b7609fd22ca21685da56e48e5fdf61a6a260cfb66288d53d41f",
+   "dest_sha256": "aab6d8b6809c1b7609fd22ca21685da56e48e5fdf61a6a260cfb66288d53d41f",
+   "bytes": 12529,
+   "change": "verbatim",
+   "note": ""
+  },
+  {
+   "dest": "tools/extract/Cargo.toml",
+   "source": "research_fetch/src/yk_cve-2026-98260/tools/extract/Cargo.toml",
+   "source_sha256": "26d08a4bcba48608a4eb520bc27ece2bd9a0d2a31f060a639490e480714754f0",
+   "dest_sha256": "26d08a4bcba48608a4eb520bc27ece2bd9a0d2a31f060a639490e480714754f0",
+   "bytes": 464,
+   "change": "verbatim",
+   "note": ""
+  },
+  {
+   "dest": "tools/extract/LICENSE",
+   "source": "research_fetch/src/yk_cve-2026-98260/tools/extract/LICENSE",
+   "source_sha256": "3ddf9be5c28fe27dad143a5dc76eea25222ad1dd68934a047064e56ed2fa40c5",
+   "dest_sha256": "3ddf9be5c28fe27dad143a5dc76eea25222ad1dd68934a047064e56ed2fa40c5",
+   "bytes": 11560,
+   "change": "verbatim",
+   "note": ""
+  },
+  {
+   "dest": "tools/extract/NOTICE",
+   "source": "research_fetch/src/yk_cve-2026-98260/tools/extract/NOTICE",
+   "source_sha256": "ca1242ee3e2533fcbca349d1615857d79a73ae8b04cf0e8f80f1bb3b14b8d497",
+   "dest_sha256": "ca1242ee3e2533fcbca349d1615857d79a73ae8b04cf0e8f80f1bb3b14b8d497",
+   "bytes": 851,
+   "change": "verbatim",
+   "note": ""
+  },
+  {
+   "dest": "tools/extract/src/boot.rs",
+   "source": "research_fetch/src/yk_cve-2026-98260/tools/extract/src/boot.rs",
+   "source_sha256": "8e68d3d5e5d3cf9c22c9751a6a5d885781be98dfa11410ad7616495ae6c599cd",
+   "dest_sha256": "8e68d3d5e5d3cf9c22c9751a6a5d885781be98dfa11410ad7616495ae6c599cd",
+   "bytes": 17296,
+   "change": "verbatim",
+   "note": ""
+  },
+  {
+   "dest": "tools/extract/src/btf.rs",
+   "source": "research_fetch/src/yk_cve-2026-98260/tools/extract/src/btf.rs",
+   "source_sha256": "2ebdfabfea90fec6278bd9875fde2868683e5063a30140703c22e7e1a8f81839",
+   "dest_sha256": "2ebdfabfea90fec6278bd9875fde2868683e5063a30140703c22e7e1a8f81839",
+   "bytes": 14076,
+   "change": "verbatim",
+   "note": ""
+  },
+  {
+   "dest": "tools/extract/src/derive.rs",
+   "source": "research_fetch/src/yk_cve-2026-98260/tools/extract/src/derive.rs",
+   "source_sha256": "07e6fcebb9198b46f534b0c7d2381d2faac7fb86e0343e842e2c3a24c4014283",
+   "dest_sha256": "07e6fcebb9198b46f534b0c7d2381d2faac7fb86e0343e842e2c3a24c4014283",
+   "bytes": 29270,
+   "change": "verbatim",
+   "note": ""
+  },
+  {
+   "dest": "tools/extract/src/disasm.rs",
+   "source": "research_fetch/src/yk_cve-2026-98260/tools/extract/src/disasm.rs",
+   "source_sha256": "b090d6e7e57c2bfffa35cb764dabf1fed567db5beb811f107babd7bd060925d0",
+   "dest_sha256": "b090d6e7e57c2bfffa35cb764dabf1fed567db5beb811f107babd7bd060925d0",
+   "bytes": 8937,
+   "change": "verbatim",
+   "note": ""
+  },
+  {
+   "dest": "tools/extract/src/error.rs",
+   "source": "research_fetch/src/yk_cve-2026-98260/tools/extract/src/error.rs",
+   "source_sha256": "30be8d42711a637cb65162d04a24f75d72769e70c00a943168a401560b349781",
+   "dest_sha256": "30be8d42711a637cb65162d04a24f75d72769e70c00a943168a401560b349781",
+   "bytes": 1881,
+   "change": "verbatim",
+   "note": ""
+  },
+  {
+   "dest": "tools/extract/src/kallsyms.rs",
+   "source": "research_fetch/src/yk_cve-2026-98260/tools/extract/src/kallsyms.rs",
+   "source_sha256": "55dd11dbe03579315a61f9b7440281fda2734413e3fd79ba7481a59acd091ca8",
+   "dest_sha256": "55dd11dbe03579315a61f9b7440281fda2734413e3fd79ba7481a59acd091ca8",
+   "bytes": 3934,
+   "change": "verbatim",
+   "note": ""
+  },
+  {
+   "dest": "tools/extract/src/kallsyms_finder.rs",
+   "source": "research_fetch/src/yk_cve-2026-98260/tools/extract/src/kallsyms_finder.rs",
+   "source_sha256": "af982c0faef35aeba580828a4c4cf538b3f4dff03b1ea352ce6cf92b1f46c56d",
+   "dest_sha256": "af982c0faef35aeba580828a4c4cf538b3f4dff03b1ea352ce6cf92b1f46c56d",
+   "bytes": 21797,
+   "change": "verbatim",
+   "note": ""
+  },
+  {
+   "dest": "tools/extract/src/kbuilds.rs",
+   "source": "research_fetch/src/yk_cve-2026-98260/tools/extract/src/kbuilds.rs",
+   "source_sha256": "7287f0fefa721c8b1949635ecd67d30343fa47727995b5384843fc384df512c7",
+   "dest_sha256": "7287f0fefa721c8b1949635ecd67d30343fa47727995b5384843fc384df512c7",
+   "bytes": 11550,
+   "change": "verbatim",
+   "note": ""
+  },
+  {
+   "dest": "tools/extract/src/lib.rs",
+   "source": "research_fetch/src/yk_cve-2026-98260/tools/extract/src/lib.rs",
+   "source_sha256": "322e41725058d395f3db60b8eaad54d1c1dbb0fe6ed87c87edc6925fa1402ad0",
+   "dest_sha256": "322e41725058d395f3db60b8eaad54d1c1dbb0fe6ed87c87edc6925fa1402ad0",
+   "bytes": 466,
+   "change": "verbatim",
+   "note": ""
+  },
+  {
+   "dest": "tools/extract/src/main.rs",
+   "source": "research_fetch/src/yk_cve-2026-98260/tools/extract/src/main.rs",
+   "source_sha256": "8ec1c0ef152d01a65d16eef86dbd5b51de5baa24992613564e59128952f26eb5",
+   "dest_sha256": "8ec1c0ef152d01a65d16eef86dbd5b51de5baa24992613564e59128952f26eb5",
+   "bytes": 2535,
+   "change": "verbatim",
+   "note": ""
+  },
+  {
+   "dest": "tools/extract/src/report.rs",
+   "source": "research_fetch/src/yk_cve-2026-98260/tools/extract/src/report.rs",
+   "source_sha256": "f3abec7bd8c14a8f5be5cf4c3356d78d32ce5f991152dce939fc3e0a17a0ff13",
+   "dest_sha256": "f3abec7bd8c14a8f5be5cf4c3356d78d32ce5f991152dce939fc3e0a17a0ff13",
+   "bytes": 2364,
+   "change": "verbatim",
+   "note": ""
+  },
+  {
+   "dest": "tools/fork_trace.c",
+   "source": "research_fetch/src/yk_cve-2026-98260/tools/fork_trace.c",
+   "source_sha256": "b4b38828b0afade2b9ef303a6af35f51b7f23da377e0a543a56f45107a22ef59",
+   "dest_sha256": "b4b38828b0afade2b9ef303a6af35f51b7f23da377e0a543a56f45107a22ef59",
+   "bytes": 392,
+   "change": "verbatim",
+   "note": ""
+  },
+  {
+   "dest": "tools/leak_iso.c",
+   "source": "research_fetch/src/yk_cve-2026-98260/tools/leak_iso.c",
+   "source_sha256": "fa8e990305a7e16e918256663f1f86a2a78f6512246c6637acfebb804eeb4be6",
+   "dest_sha256": "fa8e990305a7e16e918256663f1f86a2a78f6512246c6637acfebb804eeb4be6",
+   "bytes": 7429,
+   "change": "verbatim",
+   "note": ""
+  },
+  {
+   "dest": "tools/stream_test.c",
+   "source": "research_fetch/src/yk_cve-2026-98260/tools/stream_test.c",
+   "source_sha256": "7638e35bc5ee5735e4724e994f660ded35cfaf62a37ede76ac03232dbe7ce2f0",
+   "dest_sha256": "7638e35bc5ee5735e4724e994f660ded35cfaf62a37ede76ac03232dbe7ce2f0",
+   "bytes": 624,
+   "change": "verbatim",
+   "note": ""
+  },
+  {
+   "dest": "tools/timer_trace.c",
+   "source": "research_fetch/src/yk_cve-2026-98260/tools/timer_trace.c",
+   "source_sha256": "fd5ab6ec925d11e2099c9d32c906a503434af9741156ba1de73de1676c2e99c6",
+   "dest_sha256": "fd5ab6ec925d11e2099c9d32c906a503434af9741156ba1de73de1676c2e99c6",
+   "bytes": 1016,
+   "change": "verbatim",
+   "note": ""
+  },
+  {
+   "dest": "tools/trace_calls.c",
+   "source": "research_fetch/src/yk_cve-2026-98260/tools/trace_calls.c",
+   "source_sha256": "eec81796778d940acab11b7bdb8500e28291b70018c3e591083606b55682743b",
+   "dest_sha256": "eec81796778d940acab11b7bdb8500e28291b70018c3e591083606b55682743b",
+   "bytes": 1604,
+   "change": "verbatim",
+   "note": ""
+  },
+  {
+   "dest": "tools/trace_dump.c",
+   "source": "research_fetch/src/yk_cve-2026-98260/tools/trace_dump.c",
+   "source_sha256": "241b7b28dc8620411916f1a8905476f9b136eafbc7c9dc62a21bc33427028ba7",
+   "dest_sha256": "241b7b28dc8620411916f1a8905476f9b136eafbc7c9dc62a21bc33427028ba7",
+   "bytes": 1482,
+   "change": "verbatim",
+   "note": ""
+  },
+  {
+   "dest": "tools/trace_leak_test.c",
+   "source": "research_fetch/src/yk_cve-2026-98260/tools/trace_leak_test.c",
+   "source_sha256": "b9c4ef7feb3dd5c4cd0f6b2741a5e31bcb91277950a7fd7d4ae70157fa8ea973",
+   "dest_sha256": "b9c4ef7feb3dd5c4cd0f6b2741a5e31bcb91277950a7fd7d4ae70157fa8ea973",
+   "bytes": 3656,
+   "change": "verbatim",
+   "note": ""
+  },
+  {
+   "dest": "tools/trace_parse.c",
+   "source": "research_fetch/src/yk_cve-2026-98260/tools/trace_parse.c",
+   "source_sha256": "b9747c4fffe4fde27ee0e20f9a055ef14ba14bd8bd6135301c505f4533c89288",
+   "dest_sha256": "b9747c4fffe4fde27ee0e20f9a055ef14ba14bd8bd6135301c505f4533c89288",
+   "bytes": 1632,
+   "change": "verbatim",
+   "note": ""
+  },
+  {
+   "dest": "backup/backup_partitions.sh",
+   "source": "research_fetch/src/yk_cve-2026-98260/timer/backup/backup_partitions.sh",
+   "source_sha256": "c7ed2e0f89d80b7e17062865436deeb4e2da045c4f80eb8e226b62a47249364d",
+   "dest_sha256": "1287dde382758671d9c83cfa61b4296219a24c64f50453a4b88f838207a9cac6",
+   "bytes": 1857,
+   "change": "modified",
+   "note": "adb path is no longer hard-coded to the author's machine; comment now points at the published rules file"
+  },
+  {
+   "dest": "backup/compare_backup.py",
+   "source": "research_fetch/src/yk_cve-2026-98260/timer/backup/compare_backup.py",
+   "source_sha256": "621a0e875bcc31cc2b9a96ae10d96d26e0011cbeec70da584086e30f1370d7e7",
+   "dest_sha256": "621a0e875bcc31cc2b9a96ae10d96d26e0011cbeec70da584086e30f1370d7e7",
+   "bytes": 11668,
+   "change": "verbatim",
+   "note": ""
+  },
+  {
+   "dest": "lk/lk_container.py",
+   "source": "research_fetch/src/yk_cve-2026-98260/timer/ghidra/lk_container.py",
+   "source_sha256": "6389ef32d18e02a8a627370b0636e926af217720df08cca3e14d0474c719d7c2",
+   "dest_sha256": "6389ef32d18e02a8a627370b0636e926af217720df08cca3e14d0474c719d7c2",
+   "bytes": 2723,
+   "change": "verbatim",
+   "note": ""
+  },
+  {
+   "dest": "lk/lk_patch_build.py",
+   "source": "research_fetch/src/yk_cve-2026-98260/timer/ghidra/lk_patch_build.py",
+   "source_sha256": "f11f3c995e41a51332bcfa080e636755155a615428f6321d3eb147d6f7279e9f",
+   "dest_sha256": "f11f3c995e41a51332bcfa080e636755155a615428f6321d3eb147d6f7279e9f",
+   "bytes": 4111,
+   "change": "verbatim",
+   "note": ""
+  },
+  {
+   "dest": "lk/misc_slot_build.py",
+   "source": "research_fetch/src/yk_cve-2026-98260/timer/ghidra/misc_slot_build.py",
+   "source_sha256": "315ff595300ddd14524581dfcb3d81c1330e95252349b5af0aaeffb3e6e43d74",
+   "dest_sha256": "315ff595300ddd14524581dfcb3d81c1330e95252349b5af0aaeffb3e6e43d74",
+   "bytes": 2881,
+   "change": "verbatim",
+   "note": ""
+  },
+  {
+   "dest": "lk/pl_verify_emu.py",
+   "source": "research_fetch/src/yk_cve-2026-98260/timer/ghidra/pl_verify_emu.py",
+   "source_sha256": "5fd06af67f3b1f6e2b0a921596019b557995c562677dfe1997e4272133a6ea9c",
+   "dest_sha256": "5fd06af67f3b1f6e2b0a921596019b557995c562677dfe1997e4272133a6ea9c",
+   "bytes": 18793,
+   "change": "verbatim",
+   "note": ""
+  },
+  {
+   "dest": "lk/b2_verify_emu.py",
+   "source": "research_fetch/src/yk_cve-2026-98260/timer/ghidra/b2_verify_emu.py",
+   "source_sha256": "05c3a63d00a39b9b3f53e6f68a8ed5d3b7438d4a0f89f7ba75ae30a002bf2a28",
+   "dest_sha256": "05c3a63d00a39b9b3f53e6f68a8ed5d3b7438d4a0f89f7ba75ae30a002bf2a28",
+   "bytes": 10783,
+   "change": "verbatim",
+   "note": ""
+  },
+  {
+   "dest": "lk/lk_handler_emu.py",
+   "source": "research_fetch/src/yk_cve-2026-98260/timer/ghidra/lk_handler_emu.py",
+   "source_sha256": "d1f947d57bcf789cf527b09a774dc20bbec7a9a845323a78f86c69858abb2d59",
+   "dest_sha256": "d1f947d57bcf789cf527b09a774dc20bbec7a9a845323a78f86c69858abb2d59",
+   "bytes": 10195,
+   "change": "verbatim",
+   "note": ""
+  },
+  {
+   "dest": "lk/seclib_diff.py",
+   "source": "research_fetch/src/yk_cve-2026-98260/timer/ghidra/seclib_diff.py",
+   "source_sha256": "ab3e8179104c05bdad5b48f85952d5c4be6f12f81d907e58f7cce1de4aae04e4",
+   "dest_sha256": "ab3e8179104c05bdad5b48f85952d5c4be6f12f81d907e58f7cce1de4aae04e4",
+   "bytes": 2136,
+   "change": "verbatim",
+   "note": ""
+  },
+  {
+   "dest": "lk/lk_find_base.py",
+   "source": "research_fetch/src/yk_cve-2026-98260/timer/ghidra/lk_find_base.py",
+   "source_sha256": "66b9a74389efa61e6b825ee63361e54a3c601c6a318907ba9a2d018b44e68498",
+   "dest_sha256": "66b9a74389efa61e6b825ee63361e54a3c601c6a318907ba9a2d018b44e68498",
+   "bytes": 3647,
+   "change": "verbatim",
+   "note": ""
+  },
+  {
+   "dest": "lk/lk_strxref.py",
+   "source": "research_fetch/src/yk_cve-2026-98260/timer/ghidra/lk_strxref.py",
+   "source_sha256": "9bcd785a0d6c8c7f37e2d3c003716d757fd55cc91377c5decd833c79d4a82bde",
+   "dest_sha256": "9bcd785a0d6c8c7f37e2d3c003716d757fd55cc91377c5decd833c79d4a82bde",
+   "bytes": 4147,
+   "change": "verbatim",
+   "note": ""
+  },
+  {
+   "dest": "lk/lk_bxref.py",
+   "source": "research_fetch/src/yk_cve-2026-98260/timer/ghidra/lk_bxref.py",
+   "source_sha256": "6cd0d309acd08f73705263836548ab7c71ff3483bb8b410d0a3de92eb12fcca1",
+   "dest_sha256": "6cd0d309acd08f73705263836548ab7c71ff3483bb8b410d0a3de92eb12fcca1",
+   "bytes": 1376,
+   "change": "verbatim",
+   "note": ""
+  },
+  {
+   "dest": "lk/bin_xref.py",
+   "source": "research_fetch/src/yk_cve-2026-98260/timer/ghidra/bin_xref.py",
+   "source_sha256": "7e490b9e843a97d93029cb3f33ce86db1de4dc3f6a7f65726269f163b7866869",
+   "dest_sha256": "7e490b9e843a97d93029cb3f33ce86db1de4dc3f6a7f65726269f163b7866869",
+   "bytes": 5803,
+   "change": "verbatim",
+   "note": ""
+  },
+  {
+   "dest": "lk/cert_fields.py",
+   "source": "ghidra_scripts/cert_fields.py",
+   "source_sha256": "f61c13e642a200c551dcd4eeb59689002deb2ed072ba8ee9697ca5b24e2a7014",
+   "dest_sha256": "002f7535ca503a9bb0305f61ebd2e9d9f93772372d8345a281fa3400ffb7bc35",
+   "bytes": 3287,
+   "change": "modified",
+   "note": "image hash now taken over the data zero-padded to a multiple of 16 bytes, as the bootloader does (the original compared a plain SHA-256 and reported '!=' on three of five sub-images of the stock container); docstring says so"
+  },
+  {
+   "dest": "lk/der_dump.py",
+   "source": "ghidra_scripts/der_dump.py",
+   "source_sha256": "ae0abfa0d547e90fcb65214e6fe11a83bb75d73f11a198e7c10a07f2fb43c452",
+   "dest_sha256": "ae0abfa0d547e90fcb65214e6fe11a83bb75d73f11a198e7c10a07f2fb43c452",
+   "bytes": 2894,
+   "change": "verbatim",
+   "note": ""
+  },
+  {
+   "dest": "lk/b2_trace.py",
+   "source": "ghidra_scripts/b2_trace.py",
+   "source_sha256": "075ec7ad8d856ffa885deb488da4b018464424fb5534c08e27f7d4a996df7bb5",
+   "dest_sha256": "075ec7ad8d856ffa885deb488da4b018464424fb5534c08e27f7d4a996df7bb5",
+   "bytes": 4339,
+   "change": "verbatim",
+   "note": ""
+  },
+  {
+   "dest": "lk/pl_emu_bt.py",
+   "source": "ghidra_scripts/pl_emu_bt.py",
+   "source_sha256": "60764782f082c8004cb87538bfcc8ad56b3fb5039a499f9d2298b86e0cfe9e6c",
+   "dest_sha256": "60764782f082c8004cb87538bfcc8ad56b3fb5039a499f9d2298b86e0cfe9e6c",
+   "bytes": 3009,
+   "change": "verbatim",
+   "note": ""
+  },
+  {
+   "dest": "lk/pl_emu_probe.py",
+   "source": "ghidra_scripts/pl_emu_probe.py",
+   "source_sha256": "d78fabe3ef2284413e7e5201cc003cbd028fe715a379965a39ff5c9f21c670a3",
+   "dest_sha256": "d78fabe3ef2284413e7e5201cc003cbd028fe715a379965a39ff5c9f21c670a3",
+   "bytes": 3873,
+   "change": "verbatim",
+   "note": ""
+  },
+  {
+   "dest": "lk/pl_emu_trace.py",
+   "source": "ghidra_scripts/pl_emu_trace.py",
+   "source_sha256": "f95367b562e983ca27ccf15cd94f907802948b877421a7ab4dde125b6d16c20b",
+   "dest_sha256": "f95367b562e983ca27ccf15cd94f907802948b877421a7ab4dde125b6d16c20b",
+   "bytes": 3210,
+   "change": "verbatim",
+   "note": ""
+  },
+  {
+   "dest": "lk/ghidra/lk_import.py",
+   "source": "ghidra_scripts/lk_import.py",
+   "source_sha256": "e23a5518874dd92c9c6eb098c393154d0d767d65455aac1350d3fb44ac5902bf",
+   "dest_sha256": "e23a5518874dd92c9c6eb098c393154d0d767d65455aac1350d3fb44ac5902bf",
+   "bytes": 4471,
+   "change": "verbatim",
+   "note": ""
+  },
+  {
+   "dest": "lk/ghidra/lk_slotmeta.py",
+   "source": "ghidra_scripts/lk_slotmeta.py",
+   "source_sha256": "358da0ecc55da8917e94aa30db91fa04f7f4c9d7de2a68e5d29e57786497fcdb",
+   "dest_sha256": "358da0ecc55da8917e94aa30db91fa04f7f4c9d7de2a68e5d29e57786497fcdb",
+   "bytes": 5425,
+   "change": "verbatim",
+   "note": ""
+  },
+  {
+   "dest": "lk/ghidra/lk_decomp.py",
+   "source": "ghidra_scripts/lk_decomp.py",
+   "source_sha256": "0bb59fa8e2d66d0862c712ca181a3efb848eadaf73889e5886c535ab22d5043b",
+   "dest_sha256": "717fa9444781d31dcc8e45f91fb66b23bfde94c9be7ba81ad9b0c0a2a71ecaa5",
+   "bytes": 3580,
+   "change": "modified",
+   "note": "Ghidra project directory: env LK_GHIDRA_PROJECT or <repo>/out/ghidra_proj instead of a hard-coded local path"
+  },
+  {
+   "dest": "lk/ghidra/lk_funcs.py",
+   "source": "ghidra_scripts/lk_funcs.py",
+   "source_sha256": "bc1b07a9e09717309b7d0473f9654591287ca84dadfe1437e96bb3e73d562efc",
+   "dest_sha256": "a89d3b588511fd057442bc59e8b290d874fe7625a3075ce85a064c6fb156b184",
+   "bytes": 1156,
+   "change": "modified",
+   "note": "Ghidra project directory: env LK_GHIDRA_PROJECT or <repo>/out/ghidra_proj instead of a hard-coded local path"
+  },
+  {
+   "dest": "lk/ghidra/lk_refs.py",
+   "source": "ghidra_scripts/lk_refs.py",
+   "source_sha256": "96d4847b0a469027f5c69b7e260cccaafa7d14a649bef30d6a111079c9b47a06",
+   "dest_sha256": "61ac7e287d8dbc59155a6c22e0922e7632ee270755c21c0a941e0087608091d9",
+   "bytes": 1863,
+   "change": "modified",
+   "note": "Ghidra project directory: env LK_GHIDRA_PROJECT or <repo>/out/ghidra_proj instead of a hard-coded local path"
+  },
+  {
+   "dest": "unlock/pc_usbdk.py",
+   "source": "ghidra_scripts/pc_usbdk.py",
+   "source_sha256": "303bd6ffcd5f5979a9142f728d501c4b7ece346b6846963c56c510a80d1138b7",
+   "dest_sha256": "a8de813c067c805f88d765c4dee930ec22671ffec10519505dd570f1a5a1f78c",
+   "bytes": 11203,
+   "change": "modified",
+   "note": "docstring: pointer to the upstream UsbDk headers instead of a local scratch directory"
+  },
+  {
+   "dest": "unlock/pc_usb_desc.py",
+   "source": "ghidra_scripts/pc_usb_desc.py",
+   "source_sha256": "4d1bf37735bf513d425deb1956b35a8ffd9be5a6a88c668567e8094e33b8d155",
+   "dest_sha256": "fe211d62d0af0c2a9c4477d057ea065d812725a446a37f19e5709d864a7bc77a",
+   "bytes": 11412,
+   "change": "modified",
+   "note": "one comment: development step number removed; code unchanged"
+  },
+  {
+   "dest": "docs/evidence/reverify_2026-12-03.md",
+   "source": "lk_b_unlock_2026-12-03/reverify_2026-12-03.md",
+   "source_sha256": "0d12915a25056d289cbc86426ca302b9bb996ef12c6ded5101839c914cd5f12d",
+   "dest_sha256": "4a918baf0fb19de468b8b7f86481a46fcc3ebfef6343be865dde7127f4518a97",
+   "bytes": 10212,
+   "change": "redacted",
+   "note": "redacted copy"
+  },
+  {
+   "dest": "docs/evidence/patch-manifests/lk_b_unlock.img.json",
+   "source": "lk_b_unlock_2026-12-03/lk_b_unlock.img.json",
+   "source_sha256": "acc0209b5e4ada4bc0188ea9ff3eaa7e0e02a95321bdec25d3debd3913766c9b",
+   "dest_sha256": "acc0209b5e4ada4bc0188ea9ff3eaa7e0e02a95321bdec25d3debd3913766c9b",
+   "bytes": 883,
+   "change": "verbatim",
+   "note": ""
+  },
+  {
+   "dest": "docs/evidence/patch-manifests/lk_a_unlock.img.json",
+   "source": "lk_b_unlock_2026-12-03/lk_a_unlock.img.json",
+   "source_sha256": "671cb7e49f8ea960ecf56e792b7335ea19f4a43dd3029e3637baecd007216df6",
+   "dest_sha256": "671cb7e49f8ea960ecf56e792b7335ea19f4a43dd3029e3637baecd007216df6",
+   "bytes": 883,
+   "change": "verbatim",
+   "note": ""
+  },
+  {
+   "dest": "docs/evidence/patch-manifests/lk_b_unlock.img.verify.log",
+   "source": "lk_b_unlock_2026-12-03/verify/lk_b_unlock.img.verify.log",
+   "source_sha256": "767fb40bf3560addd64d07f80e748107d98ac4f6cdc176b89dae9bcb2e976147",
+   "dest_sha256": "95c547766db33dc71182b0723f6b9ec7effa3289bc4653f3767d854caefc903e",
+   "bytes": 1110,
+   "change": "redacted",
+   "note": "redacted copy"
+  },
+  {
+   "dest": "docs/references/open-source-unlock-projects-survey.md",
+   "source": "V2339FA_开源BL解锁项目调研_2026-12-03.md",
+   "source_sha256": "a70464b30fb6b3c70a869718251465beb311e6f78b025ebba15d36edd9207bba",
+   "dest_sha256": "d1753da80fb30752de0d03ca0e4ec08429a9173cca299261c973da66c5ae8adb",
+   "bytes": 11474,
+   "change": "redacted",
+   "note": "redacted copy"
+  },
+  {
+   "dest": "docs/references/third-party-lk-tools.md",
+   "source": "3rdparty_lk/README.md",
+   "source_sha256": "ea41e1c13e8a872ad34cb75a30de0df822fafce9500b055900300b906da20f4a",
+   "dest_sha256": "62f0a64932910176cb952d5e9f009e80c572d7222a0d07b26f7bf58b50df8fd1",
+   "bytes": 4726,
+   "change": "redacted",
+   "note": "redacted copy"
+  },
+  {
+   "dest": "exploit/derive/extract_sites.py",
+   "source": "kr_98260/build/extract_sites.py",
+   "source_sha256": "b44453368cdfeb25f2ce599113050df61d6bb2250e20181879f110e22224e41b",
+   "dest_sha256": "3bc2dd7a133ccf3e44edc8f97b72a2abc6ddf0df6d606860e3c05114bc050234",
+   "bytes": 6207,
+   "change": "modified",
+   "note": "local kernel artifacts (kernel.elf / kallsyms / BTF) are no longer hard-coded to the author's directory: environment variables KERNEL_ARTIFACTS (directory) or KERNEL_ELF / KALLSYMS / BTF / VMLINUX_ELF, default <repo>/out/kernel"
+  },
+  {
+   "dest": "exploit/derive/check_order.py",
+   "source": "kr_98260/build/check_order.py",
+   "source_sha256": "37602a4a0cc9b64a1acaf4e57705a2d89001eec0b06eb6ec11ca1402bd4edc0a",
+   "dest_sha256": "1168f59fef4b263903f9c6554d4c4d5c292be322b4c487bc6e7664f0eaf47c02",
+   "bytes": 3982,
+   "change": "modified",
+   "note": "local kernel artifacts (kernel.elf / kallsyms / BTF) are no longer hard-coded to the author's directory: environment variables KERNEL_ARTIFACTS (directory) or KERNEL_ELF / KALLSYMS / BTF / VMLINUX_ELF, default <repo>/out/kernel; header comment/import lines restored after a bad replacement during assembly (checked: compiles, runs)"
+  },
+  {
+   "dest": "exploit/derive/btf_query.py",
+   "source": "kr_98260/build/btf_query.py",
+   "source_sha256": "83c06a6ebe4d459f5d6f0eb572e31a3dff4fb853f1277830823d2121d3ee2997",
+   "dest_sha256": "f613d65469ac1c7571497eb351ab46bb2577772f32a3ab97dac5943a3921f72d",
+   "bytes": 4048,
+   "change": "modified",
+   "note": "local kernel artifacts (kernel.elf / kallsyms / BTF) are no longer hard-coded to the author's directory: environment variables KERNEL_ARTIFACTS (directory) or KERNEL_ELF / KALLSYMS / BTF / VMLINUX_ELF, default <repo>/out/kernel"
+  },
+  {
+   "dest": "exploit/derive/btf_struct.py",
+   "source": "kr_98260/build/btf_struct.py",
+   "source_sha256": "b721587bc63494b5a42b1e5e1099a38b13ddebb8f6151ee371725c607dd56b4c",
+   "dest_sha256": "d509acc388a655bff60c70493979b75eb8b1e591ef54723a32746bb3341246dc",
+   "bytes": 4186,
+   "change": "modified",
+   "note": "local kernel artifacts (kernel.elf / kallsyms / BTF) are no longer hard-coded to the author's directory: environment variables KERNEL_ARTIFACTS (directory) or KERNEL_ELF / KALLSYMS / BTF / VMLINUX_ELF, default <repo>/out/kernel"
+  },
+  {
+   "dest": "exploit/derive/kfunc_disasm.py",
+   "source": "kr_98260/build/kfunc_disasm.py",
+   "source_sha256": "c725e3aa084151b8b6dfccb826b7b415b0e1ddf398d66a4c39a2ab064196a6a6",
+   "dest_sha256": "90225c6ea2e132f60e66ea11787088c82e24258e205c79e7c4ac4d5fe2f37209",
+   "bytes": 3834,
+   "change": "modified",
+   "note": "local kernel artifacts (kernel.elf / kallsyms / BTF) are no longer hard-coded to the author's directory: environment variables KERNEL_ARTIFACTS (directory) or KERNEL_ELF / KALLSYMS / BTF / VMLINUX_ELF, default <repo>/out/kernel"
+  },
+  {
+   "dest": "exploit/derive/u64_consts.py",
+   "source": "kr_98260/build/u64_consts.py",
+   "source_sha256": "3e71d0898404f808567b863ee699e7aac5b071248e4a1ea7ce43b0cf586d6221",
+   "dest_sha256": "3e71d0898404f808567b863ee699e7aac5b071248e4a1ea7ce43b0cf586d6221",
+   "bytes": 2337,
+   "change": "verbatim",
+   "note": ""
+  },
+  {
+   "dest": "exploit/derive/elf_xref.py",
+   "source": "kr_98260/build/elf_xref.py",
+   "source_sha256": "e24cacb6a2fe41d454223291de15b41c40ce71e46d84d180c1f7430e18868630",
+   "dest_sha256": "e24cacb6a2fe41d454223291de15b41c40ce71e46d84d180c1f7430e18868630",
+   "bytes": 4101,
+   "change": "verbatim",
+   "note": ""
+  },
+  {
+   "dest": "exploit/derive/disasm_sites.py",
+   "source": "kr_98260/build/disasm_sites.py",
+   "source_sha256": "f933134c3564584ea40ce2e3d9e7a68bfdb9ddeba3db1b36e0d18fcb31194f23",
+   "dest_sha256": "f933134c3564584ea40ce2e3d9e7a68bfdb9ddeba3db1b36e0d18fcb31194f23",
+   "bytes": 1151,
+   "change": "verbatim",
+   "note": ""
+  },
+  {
+   "dest": "exploit/verify/verify_s5.py",
+   "source": "kr_98260/build/verify_s5.py",
+   "source_sha256": "403dac583a30ddca0e9112fb46b7552b7e9c78d7c473edbf1cf2fd9be3890e8b",
+   "dest_sha256": "5dcbe593c87de90681c7ad8cb83d1183b9d0128f338638a2030253f31818a92a",
+   "bytes": 30697,
+   "change": "modified",
+   "note": "paths of the kernel source tree and of the session-5/6 evidence logs can be given with LINUX_SRC / S5_KMSG / S6_LOGS / KALLSYMS; the evidence checks stay skipped when the logs are absent, as before; comments only: development development step numbers reworded to neutral wording, code unchanged"
+  },
+  {
+   "dest": "exploit/verify/u64_consts.py",
+   "source": "kr_98260/build/u64_consts.py",
+   "source_sha256": "3e71d0898404f808567b863ee699e7aac5b071248e4a1ea7ce43b0cf586d6221",
+   "dest_sha256": "3e71d0898404f808567b863ee699e7aac5b071248e4a1ea7ce43b0cf586d6221",
+   "bytes": 2337,
+   "change": "verbatim",
+   "note": ""
+  },
+  {
+   "dest": "exploit/verify/verify_caps.out",
+   "source": "kr_98260/build/verify_caps.out",
+   "source_sha256": "e8dc80fbd00152532d4b4c99f37fa73d8254409a2d1e5c41f0b49f027df1524e",
+   "dest_sha256": "4cad547b3d75934bfc995498363791ff94d26ae05fe23b66e2b3395805457b8d",
+   "bytes": 6135,
+   "change": "modified",
+   "note": "a saved output; session numbers in its text reworded"
+  },
+  {
+   "dest": "exploit/analysis/vb_extract.py",
+   "source": "kr_98260/build/vb_extract.py",
+   "source_sha256": "530c10e04c7a71be977ca33d41b4be08a36cd02c6c0be320c7a7bc0ebf9a4fbb",
+   "dest_sha256": "530c10e04c7a71be977ca33d41b4be08a36cd02c6c0be320c7a7bc0ebf9a4fbb",
+   "bytes": 5758,
+   "change": "verbatim",
+   "note": ""
+  },
+  {
+   "dest": "exploit/analysis/ko_survey.py",
+   "source": "kr_98260/build/ko_survey.py",
+   "source_sha256": "6d7676b83be268a4369420e641a9bbc6dac830302622acde310a811a13a33cf2",
+   "dest_sha256": "6d7676b83be268a4369420e641a9bbc6dac830302622acde310a811a13a33cf2",
+   "bytes": 3700,
+   "change": "verbatim",
+   "note": ""
+  },
+  {
+   "dest": "exploit/analysis/ko_syms.py",
+   "source": "kr_98260/build/ko_syms.py",
+   "source_sha256": "21b0b4a0e88fff3f8781ea4371dc3841df001bb68b64cb2862ca535579c85609",
+   "dest_sha256": "21b0b4a0e88fff3f8781ea4371dc3841df001bb68b64cb2862ca535579c85609",
+   "bytes": 2537,
+   "change": "verbatim",
+   "note": ""
+  },
+  {
+   "dest": "exploit/analysis/ko_disasm.py",
+   "source": "kr_98260/build/ko_disasm.py",
+   "source_sha256": "d7bacd0d9956790b713d7c9eeff6e61c126420d70f6adc22ff6ab622bb74e64d",
+   "dest_sha256": "d7bacd0d9956790b713d7c9eeff6e61c126420d70f6adc22ff6ab622bb74e64d",
+   "bytes": 8005,
+   "change": "verbatim",
+   "note": ""
+  },
+  {
+   "dest": "exploit/analysis/ko_decomp.py",
+   "source": "kr_98260/build/ko_decomp.py",
+   "source_sha256": "048c0ace4f06b2aa65c4e697e64c4120127ce9f14e827abddcec577e4cdb95cd",
+   "dest_sha256": "048c0ace4f06b2aa65c4e697e64c4120127ce9f14e827abddcec577e4cdb95cd",
+   "bytes": 3164,
+   "change": "verbatim",
+   "note": ""
+  },
+  {
+   "dest": "exploit/analysis/lkm_offset_audit.py",
+   "source": "kr_98260/build/lkm_offset_audit.py",
+   "source_sha256": "88cbdda915c759a25f7fa255c71420a38c0dbe928c78a37968fddf2b145a26da",
+   "dest_sha256": "88cbdda915c759a25f7fa255c71420a38c0dbe928c78a37968fddf2b145a26da",
+   "bytes": 4497,
+   "change": "verbatim",
+   "note": ""
+  },
+  {
+   "dest": "exploit/analysis/lkm_offset_audit2.py",
+   "source": "kr_98260/build/lkm_offset_audit2.py",
+   "source_sha256": "f047dd053abafd48ddadc659fd6df01609f2707fea6ed5f7afaf21c7aac3a89a",
+   "dest_sha256": "f047dd053abafd48ddadc659fd6df01609f2707fea6ed5f7afaf21c7aac3a89a",
+   "bytes": 5681,
+   "change": "verbatim",
+   "note": ""
+  },
+  {
+   "dest": "exploit/analysis/ko_scan.py",
+   "source": "kr_98260/build/ko_scan.py",
+   "source_sha256": "fb1913a3a631b8c89b3e689219631bdf20905422bfcae48678bebeb18484ee4e",
+   "dest_sha256": "fb1913a3a631b8c89b3e689219631bdf20905422bfcae48678bebeb18484ee4e",
+   "bytes": 3033,
+   "change": "verbatim",
+   "note": ""
+  },
+  {
+   "dest": "exploit/analysis/apk_audit.py",
+   "source": "kr_98260/build/apk_audit.py",
+   "source_sha256": "5f920e986516312836127013b2b3d1b6bd71ea8f2ee3c708ddb6ab5b6c4ee1f1",
+   "dest_sha256": "5f920e986516312836127013b2b3d1b6bd71ea8f2ee3c708ddb6ab5b6c4ee1f1",
+   "bytes": 4417,
+   "change": "verbatim",
+   "note": ""
+  },
+  {
+   "dest": "exploit/analysis/brotli_find.py",
+   "source": "kr_98260/build/brotli_find.py",
+   "source_sha256": "aad03eba1f0edb1594890eb1ea635702b74c207ef3a927372968dd3f383ddf9d",
+   "dest_sha256": "aad03eba1f0edb1594890eb1ea635702b74c207ef3a927372968dd3f383ddf9d",
+   "bytes": 2879,
+   "change": "verbatim",
+   "note": ""
+  },
+  {
+   "dest": "exploit/analysis/deflate_find.py",
+   "source": "kr_98260/build/deflate_find.py",
+   "source_sha256": "9daff44ec2de42ae380a44f8d51b037d8b9523b2dfee243de3ca30e0cd9f7d87",
+   "dest_sha256": "9daff44ec2de42ae380a44f8d51b037d8b9523b2dfee243de3ca30e0cd9f7d87",
+   "bytes": 2825,
+   "change": "verbatim",
+   "note": ""
+  },
+  {
+   "dest": "exploit/probes/probe1.c",
+   "source": "kr_98260/build/probe1.c",
+   "source_sha256": "ec9ca25798051a6bc7b27ff5f9165275dfcabc9f7dfa8be00cfcb6202da45c75",
+   "dest_sha256": "e6987c9cbe8457decd1d95a4dfaa9b7fd43f6e17fe632f1525ab8773e898c63f",
+   "bytes": 18448,
+   "change": "modified",
+   "note": "header comment: development step number removed; code unchanged"
+  },
+  {
+   "dest": "exploit/probes/probe2.c",
+   "source": "kr_98260/build/probe2.c",
+   "source_sha256": "0e957651b894e9556f31716d0bff17cfecbe679bbe7c4a9ae22fb7498702f889",
+   "dest_sha256": "83dbd589d16cfeba5ea1829c0790570cff2db02dfaac4ca2dccd0e4bb0f82ff3",
+   "bytes": 8374,
+   "change": "modified",
+   "note": "header comment: development step number removed; code unchanged"
+  },
+  {
+   "dest": "exploit/probes/probe3.c",
+   "source": "kr_98260/build/probe3.c",
+   "source_sha256": "2244d3fa7cb09aa669c6166c35623ca551c360e7f131f84a0dce41aa2eb13d66",
+   "dest_sha256": "368974b72435cdfcaecf447ed5e44ebabd5c4933ccac0ea5ff0cc7922f9ec5a5",
+   "bytes": 3963,
+   "change": "modified",
+   "note": "header comment: development step number removed; code unchanged"
+  },
+  {
+   "dest": "exploit/probes/root_forensics.sh",
+   "source": "kr_98260/build/root_forensics.sh",
+   "source_sha256": "54f842937965b96e3f9fdd6496c69017a0b5a1bee5ec61a1ab8bb1585cae145d",
+   "dest_sha256": "8a0839b06894f82357e060625e85182c6a3caf3ce4ea57ee735ec9479ec85ef0",
+   "bytes": 1122,
+   "change": "modified",
+   "note": "header comment: development step number removed; code unchanged"
+  },
+  {
+   "dest": "ksu/initboot_stage.sh",
+   "source": "research_fetch/src/yk_cve-2026-98260/timer/ksu_stage/initboot_stage.sh",
+   "source_sha256": "430590bf50eef809960078c3028cd4c4c55a87947ac2ba73683920353d35e53e",
+   "dest_sha256": "00ce422c6ce0f9fbbed51efc21803fc8d54da56a1c331284b565d0c64142f6ee",
+   "bytes": 2603,
+   "change": "modified",
+   "note": "comments only: development label reworded - the file pushed to the device hashed 430590bf…, behaviour identical"
+  },
+  {
+   "dest": "ksu/ksu_bootimg_inspect.py",
+   "source": "research_fetch/src/yk_cve-2026-98260/timer/ghidra/ksu_bootimg_inspect.py",
+   "source_sha256": "5c4152d87386288c0e10b29e971470a63c2c9735fc27368198a365a8f5cd50a8",
+   "dest_sha256": "2472fd5e11ae0c4fd0bbf2ab09fd3692bec38d0dd33020a9613c6f20c053f2de",
+   "bytes": 7015,
+   "change": "modified",
+   "note": "header, footer and vbmeta fields are now parsed with the libavb layout (the original read the descriptor / rollback / flags fields 16 bytes early and never reached the hash descriptor); the ramdisk is reported by compression magic and lz4_legacy block sizes instead of a 12-byte-per-segment parse that read the lz4 legacy magic as a segment size; the hash descriptor digest is recomputed over the image. Checked on the stock and the patched init_boot image (docs/evidence/logs/ksu_lkm/bootimg_inspect.out)"
+  },
+  {
+   "dest": "ksu/ksu_ramdisk_list.py",
+   "source": "research_fetch/src/yk_cve-2026-98260/timer/ghidra/ksu_ramdisk_list.py",
+   "source_sha256": "ebb455ff026701152896732281496572814cfcdf4fe09297c9849b83762c87a9",
+   "dest_sha256": "ebb455ff026701152896732281496572814cfcdf4fe09297c9849b83762c87a9",
+   "bytes": 2984,
+   "change": "verbatim",
+   "note": ""
+  },
+  {
+   "dest": "ksu/ksu_ramdisk_extract.py",
+   "source": "research_fetch/src/yk_cve-2026-98260/timer/ghidra/ksu_ramdisk_extract.py",
+   "source_sha256": "06a1d29aa5f3a0ad9e50c8f656812830f8cd309f672e314d201441216516da28",
+   "dest_sha256": "06a1d29aa5f3a0ad9e50c8f656812830f8cd309f672e314d201441216516da28",
+   "bytes": 1311,
+   "change": "verbatim",
+   "note": ""
+  },
+  {
+   "dest": "docs/evidence/screenshots/manager_after_boot.png",
+   "source": "ksu_lkm_install_2026-12-03/screens/manager_after_boot.png",
+   "source_sha256": "200ec21e1dc5d70363d94b3322b8bff7de95cdf4d8561bd6f47143a41eecc578",
+   "dest_sha256": "200ec21e1dc5d70363d94b3322b8bff7de95cdf4d8561bd6f47143a41eecc578",
+   "bytes": 226931,
+   "change": "verbatim",
+   "note": "KernelSU manager home screen: version, kernel version, model, build fingerprint, SELinux state; no personal data"
+  },
+  {
+   "dest": ".editorconfig",
+   "source": "",
+   "source_sha256": "",
+   "dest_sha256": "77a424c38b9be9178ba07428c4092fa094f72ef1f5e4421566b3b2089c9fc1a0",
+   "bytes": 536,
+   "change": "written here",
+   "note": ""
+  },
+  {
+   "dest": ".gitattributes",
+   "source": "",
+   "source_sha256": "",
+   "dest_sha256": "5e9640344b88fb04b7a3b8fa0cf973a498b5e04820e270e0c95fe43e502dd646",
+   "bytes": 294,
+   "change": "written here",
+   "note": ""
+  },
+  {
+   "dest": ".gitignore",
+   "source": "",
+   "source_sha256": "",
+   "dest_sha256": "b7e66731d950c18c4fc67ac57e969e50632b7348a137829b3624616ca99e079f",
+   "bytes": 284,
+   "change": "written here",
+   "note": ""
+  },
+  {
+   "dest": "DISCLAIMER.md",
+   "source": "",
+   "source_sha256": "",
+   "dest_sha256": "230769f2b0d53ec7f1f2598bb4320f9cec5033bb539b5ea6a29002ed098a70ea",
+   "bytes": 5564,
+   "change": "written here",
+   "note": ""
+  },
+  {
+   "dest": "LICENSE",
+   "source": "",
+   "source_sha256": "",
+   "dest_sha256": "69e746585b0cecfc243de86f952b0edbff971237987aa9ee45fe08bba7d135d3",
+   "bytes": 1140,
+   "change": "written here",
+   "note": ""
+  },
+  {
+   "dest": "NOTICE",
+   "source": "",
+   "source_sha256": "",
+   "dest_sha256": "5fdbce886e1e8da2b93cf0928c20a1c7fa7d3cca8d20c4363299571919bc57e2",
+   "bytes": 1703,
+   "change": "written here",
+   "note": ""
+  },
+  {
+   "dest": "README.en.md",
+   "source": "",
+   "source_sha256": "",
+   "dest_sha256": "d6a931fb1afafba63709c6e31e03d5874c41184de7180b463036e5789a3adda7",
+   "bytes": 19759,
+   "change": "written here",
+   "note": ""
+  },
+  {
+   "dest": "README.md",
+   "source": "",
+   "source_sha256": "",
+   "dest_sha256": "6fb05f2254e87c7aa7ff6f7807f992f4a4d1763b2cdc4f666c04b59ff2aab832",
+   "bytes": 18283,
+   "change": "written here",
+   "note": ""
+  },
+  {
+   "dest": "requirements.txt",
+   "source": "",
+   "source_sha256": "",
+   "dest_sha256": "1827aec08a2cac2acea42bdfc6d18a5d61c0438a89addc9dead936553ced8ef4",
+   "bytes": 1000,
+   "change": "written here",
+   "note": ""
+  },
+  {
+   "dest": ".github/pull_request_template.md",
+   "source": "",
+   "source_sha256": "",
+   "dest_sha256": "cb549d9331adc80e2e03e8a697649a4a149d146011bcba4c934ee57b72abd606",
+   "bytes": 2447,
+   "change": "written here",
+   "note": ""
+  },
+  {
+   "dest": ".github/ISSUE_TEMPLATE/bug_report.md",
+   "source": "",
+   "source_sha256": "",
+   "dest_sha256": "ade5f2287ac862a0f7f3b2be75a9b9849838a782d454479543c9dff7a67c8ab2",
+   "bytes": 2068,
+   "change": "written here",
+   "note": ""
+  },
+  {
+   "dest": ".github/ISSUE_TEMPLATE/config.yml",
+   "source": "",
+   "source_sha256": "",
+   "dest_sha256": "8e218c5da5ea406957856cbbdec79ceafa109e4203ef9d5c5a5d984fcb2d89df",
+   "bytes": 517,
+   "change": "written here",
+   "note": ""
+  },
+  {
+   "dest": ".github/ISSUE_TEMPLATE/danger_report.md",
+   "source": "",
+   "source_sha256": "",
+   "dest_sha256": "06f54afef8c771a003eca2cbac0c4c36d9f53484be363410ec65244356431725",
+   "bytes": 3630,
+   "change": "written here",
+   "note": ""
+  },
+  {
+   "dest": ".github/ISSUE_TEMPLATE/port_report.md",
+   "source": "",
+   "source_sha256": "",
+   "dest_sha256": "c0ca9a5d3c65cf643b07b52d2367fa7f7c6351c906092952609f917af97c23d3",
+   "bytes": 2620,
+   "change": "written here",
+   "note": ""
+  },
+  {
+   "dest": ".github/workflows/ci.yml",
+   "source": "",
+   "source_sha256": "",
+   "dest_sha256": "ad372fb73137d71dd5c7477b9a258f659eea0748d542d87206bdf5ab94b1e392",
+   "bytes": 3916,
+   "change": "written here",
+   "note": ""
+  },
+  {
+   "dest": "docs/01-root.md",
+   "source": "",
+   "source_sha256": "",
+   "dest_sha256": "b63d1f080cc27e7aa0412de2736d7856ad030234600c8dac9f361c35f72a7067",
+   "bytes": 11193,
+   "change": "written here",
+   "note": ""
+  },
+  {
+   "dest": "docs/02-backup-and-lk-extract.md",
+   "source": "",
+   "source_sha256": "",
+   "dest_sha256": "b6cca3735da6982a46babd05234594e9effdedd7c1a01d667ec06a6586eb204b",
+   "bytes": 6957,
+   "change": "written here",
+   "note": ""
+  },
+  {
+   "dest": "docs/03-lk-patch.md",
+   "source": "",
+   "source_sha256": "",
+   "dest_sha256": "4022e611bb4372f7a341a80718a4ed01bea20f8b20e1e96244f524eca0750d62",
+   "bytes": 11500,
+   "change": "written here",
+   "note": ""
+  },
+  {
+   "dest": "docs/04-write-and-unlock.md",
+   "source": "",
+   "source_sha256": "",
+   "dest_sha256": "9a1f729b064a667cbd39d7a985e5aab7cf9657cabfeb9339e80ee6cd96bcdefa",
+   "bytes": 11570,
+   "change": "written here",
+   "note": ""
+  },
+  {
+   "dest": "docs/05-safety-rules.md",
+   "source": "",
+   "source_sha256": "",
+   "dest_sha256": "c80dd7c76163e650c5aecd4fe700b20b9c60565ddff55fc8476306f827db7f69",
+   "bytes": 6312,
+   "change": "written here",
+   "note": ""
+  },
+  {
+   "dest": "docs/06-permanent-root.md",
+   "source": "",
+   "source_sha256": "",
+   "dest_sha256": "f8b27596a3b88365acb88cfc5ff19719bfaaeb8258798c3cc05dc7e747d6ff0f",
+   "bytes": 14425,
+   "change": "written here",
+   "note": "written from the session-R records listed in its header"
+  },
+  {
+   "dest": "docs/en/01-root.md",
+   "source": "",
+   "source_sha256": "",
+   "dest_sha256": "18066ed80da5c5f480694c6478d600ffaedae7ddf1a031db1be8d5c3ed1bfcb5",
+   "bytes": 12457,
+   "change": "written here",
+   "note": "English translations of docs/01-06; the Chinese originals are authoritative"
+  },
+  {
+   "dest": "docs/en/02-backup-and-lk-extract.md",
+   "source": "",
+   "source_sha256": "",
+   "dest_sha256": "81f209810d351c8bf928a6ce6b6a7b074cd39af2054de93118adc3a0d0060984",
+   "bytes": 7857,
+   "change": "written here",
+   "note": "English translations of docs/01-06; the Chinese originals are authoritative"
+  },
+  {
+   "dest": "docs/en/03-lk-patch.md",
+   "source": "",
+   "source_sha256": "",
+   "dest_sha256": "0e9db1d841fde1216455b0a0c1b4c9f3650766026135b8a268d43b6ad5741bc7",
+   "bytes": 12936,
+   "change": "written here",
+   "note": "English translations of docs/01-06; the Chinese originals are authoritative"
+  },
+  {
+   "dest": "docs/en/04-write-and-unlock.md",
+   "source": "",
+   "source_sha256": "",
+   "dest_sha256": "4a04ed793d3c33f642150e4a743ebba658ddc73f3aa3a03ffd88e4cb1739d7a3",
+   "bytes": 13390,
+   "change": "written here",
+   "note": "English translations of docs/01-06; the Chinese originals are authoritative"
+  },
+  {
+   "dest": "docs/en/05-safety-rules.md",
+   "source": "",
+   "source_sha256": "",
+   "dest_sha256": "5e0d675d7b07fd39c89eb85bb35ac77f10efba22b669789cb0ee849491176aaa",
+   "bytes": 7546,
+   "change": "written here",
+   "note": "English translations of docs/01-06; the Chinese originals are authoritative"
+  },
+  {
+   "dest": "docs/en/06-permanent-root.md",
+   "source": "",
+   "source_sha256": "",
+   "dest_sha256": "e5e34fc6515eac865989fff2a9ea1c532382022a69867d47a432c90792a85a81",
+   "bytes": 15717,
+   "change": "written here",
+   "note": "English translations of docs/01-06; the Chinese originals are authoritative"
+  },
+  {
+   "dest": "exploit/build.sh",
+   "source": "",
+   "source_sha256": "",
+   "dest_sha256": "cd377a9a8eee74e3d8d11e6fb474f53b6802007afebb8c7a2d93f83a139bdde3",
+   "bytes": 2569,
+   "change": "written here",
+   "note": ""
+  },
+  {
+   "dest": "tests/check_docs.py",
+   "source": "",
+   "source_sha256": "",
+   "dest_sha256": "5dd16e97660c14e89639b56de772d74a69b54e6833121f00956faf44383c5e8a",
+   "bytes": 5304,
+   "change": "written here",
+   "note": ""
+  },
+  {
+   "dest": "tests/lkdata.py",
+   "source": "",
+   "source_sha256": "",
+   "dest_sha256": "4a7cbb3a15f86fd4ce6ad75fa32fc97e2fe1ebf690f6110f1c07ffa53cc3b2b8",
+   "bytes": 6440,
+   "change": "written here",
+   "note": ""
+  },
+  {
+   "dest": "tests/run_tests.py",
+   "source": "",
+   "source_sha256": "",
+   "dest_sha256": "3533f5652ad3c971cf25db70adc9f590eea61c160ed77514b5ffb2ac1a54f7d6",
+   "bytes": 1176,
+   "change": "written here",
+   "note": ""
+  },
+  {
+   "dest": "tests/test_cert_fields_der.py",
+   "source": "",
+   "source_sha256": "",
+   "dest_sha256": "86d6573406063372bc31ad05f5cf5e2f0ae6295f24478252d93ee2a1a7affc00",
+   "bytes": 6774,
+   "change": "written here",
+   "note": ""
+  },
+  {
+   "dest": "tests/test_ksu_tools.py",
+   "source": "",
+   "source_sha256": "",
+   "dest_sha256": "72cd960f1fef190ac4b21d6a4b2b43714143e0d4b4c812b0ce8c58968a3bdbe5",
+   "bytes": 8486,
+   "change": "written here",
+   "note": ""
+  },
+  {
+   "dest": "tests/test_lk_container.py",
+   "source": "",
+   "source_sha256": "",
+   "dest_sha256": "955881813515977a2695eff14e2bd33d14fd4f1660ff2a7bb646ab5a72617be8",
+   "bytes": 4682,
+   "change": "written here",
+   "note": ""
+  },
+  {
+   "dest": "tests/test_lk_patch_build.py",
+   "source": "",
+   "source_sha256": "",
+   "dest_sha256": "8edbecffa94a507b84926fd68219dd723d5c38721802a090d68bd67bb26e4645",
+   "bytes": 6550,
+   "change": "written here",
+   "note": ""
+  },
+  {
+   "dest": "tests/test_make_plan.py",
+   "source": "",
+   "source_sha256": "",
+   "dest_sha256": "c51538e4b3b8e9264ccdee1c9b90bf0551352a01664dbc37617019583383e7db",
+   "bytes": 10889,
+   "change": "written here",
+   "note": ""
+  },
+  {
+   "dest": "tests/test_misc_slot_build.py",
+   "source": "",
+   "source_sha256": "",
+   "dest_sha256": "f61d70e8f68d4cc73f1fd70bf8dcce6652745f66fc7417e5e2da25d1c1080282",
+   "bytes": 5316,
+   "change": "written here",
+   "note": ""
+  },
+  {
+   "dest": "tests/test_pl_verify_emu.py",
+   "source": "",
+   "source_sha256": "",
+   "dest_sha256": "6b8534a4dfb222730041ffed3ad1d755552ebf5dbaf8b4bef990e64ec11e35c4",
+   "bytes": 5476,
+   "change": "written here",
+   "note": ""
+  },
+  {
+   "dest": "unlock/lk_common.py",
+   "source": "ghidra_scripts/lk_fastboot_probe.py",
+   "source_sha256": "61ab96e9c469924580e12e8ee2c7c7481aa6e359f52abf6c5360ac81936660cb",
+   "dest_sha256": "b6f14bb855907850c62bed5ff128cea27c8362cb2085720493d1ea287141f880",
+   "bytes": 4571,
+   "change": "modified",
+   "note": "only the transport-independent helpers of the original (log, adb, android_state, wait_android, do_getvar, do_reboot, wait_android_and_report, GETVARS, MTK_FASTBOOT) are kept verbatim; the libusb / WinUSB parts and main() are dropped; ROOT points at the repository root and OUT / LOG_DIR are new (default <repo>/out, override LK_UNLOCK_OUT); T0 gets a module-level default"
+  },
+  {
+   "dest": "unlock/lk_fastboot_live.py",
+   "source": "ghidra_scripts/lk_fastboot_live.py",
+   "source_sha256": "38f402c6c896cc198a0ea5b2cf8837a1d75926212202f2e58c8336562c18c066",
+   "dest_sha256": "16b0faeb555f513a343eec19a01137537d7ae27b9bc2fb9ae913c709b6bb8e20",
+   "bytes": 7597,
+   "change": "modified",
+   "note": "UsbDkFastboot, usbdk_direct_session, log and main() kept verbatim; the libusb branch and the dead code after main()'s return are dropped; the log directory comes from P.LOG_DIR"
+  },
+  {
+   "dest": "unlock/lk_unlock_session.py",
+   "source": "ghidra_scripts/lk_unlock_session.py",
+   "source_sha256": "496067fc93548389ca36be760d74c15a1e58601a0f5467daf4566d8441a844c5",
+   "dest_sha256": "ab1a951530b179ecd1a756b57ec8f1acce51fcfe50507eb13ceb9128a982b589",
+   "bytes": 13425,
+   "change": "modified",
+   "note": "imports lk_common; the lk_a_unlock.img path and pinned sha256 come from the plan file (--plan); the log directory is P.LOG_DIR; stage_probe (called by main() but never defined in the original, hence the NameError in an early attempt) is added; every stage_* / attach / download function is verbatim"
+  },
+  {
+   "dest": "unlock/lk_write_prep.py",
+   "source": "ghidra_scripts/lk_write_prep.py",
+   "source_sha256": "98a23a8182af547fbca563b83243f897e1d8d1f760d7e845f0ec119bce31d3ec",
+   "dest_sha256": "a7241c9af1e4966317da4cdb1540759042d697c95b111a2075944be190833abc",
+   "bytes": 7898,
+   "change": "modified",
+   "note": "the hard-coded IMAGES / ORDER tables are read from the plan file (load_plan, --plan) with image paths relative to OUT; every other function is verbatim"
+  },
+  {
+   "dest": "unlock/make_plan.py",
+   "source": "",
+   "source_sha256": "",
+   "dest_sha256": "3e32114bae281eb4e5cf1981002d0cb09c7ea6098bbbb1c6f708ab1a010274a9",
+   "bytes": 8475,
+   "change": "written here",
+   "note": "written for the repository: rebuilds the plan (sizes, before/after hashes) from a backup and the built images and refuses to write it when anything does not check out; its output reproduces the values the unlock was run with"
+  },
+  {
+   "dest": "unlock/plan.json",
+   "source": "",
+   "source_sha256": "",
+   "dest_sha256": "622c83cb07b21fcb90e03f5409ad528f4fb94da7d1364817beb455acdf64ebfb",
+   "bytes": 2313,
+   "change": "written here",
+   "note": "written for the repository: the values the unlock was run with (write/flash/slots are reproducible with make_plan.py); the descriptive about/device/usb/note fields were added by hand and are not read by the tools"
+  }
+ ]
+}

@@ -1,0 +1,32 @@
+licensing and attribution
+
+Copyright (c) 2026 YuKongA
+Copyright (c) 2026 woshigenm
+Copyright (c) 2026 V2339FA-unlock contributors
+
+## Scope
+
+Everything in this repository is licensed under the MIT License (see LICENSE) except the
+`tools/extract/` subdirectory, which is licensed under the Apache License, Version 2.0
+(see tools/extract/LICENSE and tools/extract/NOTICE).
+
+## Third-party material
+
+- `exploit/timer.c` derives from `woshigenm/CVE-2026-98260` `src/uid0.c` and `src/poc.c`, used
+  under the MIT license.
+- `exploit/` (except `build.sh`), `tools/*.c` and `tools/extract/` originate in
+  `YuKongA/CVE-2026-98260` (MIT; `tools/extract/` Apache-2.0), upstream commit ddea812, plus the
+  V2339FA additions listed in docs/provenance.md.
+- `tools/extract/` vendors the kernel-image parsers of `YuKongA/ghostlock-app/tools/extract_rs`
+  (Apache-2.0), as in upstream.
+- `unlock/pc_usbdk.py` is an original ctypes binding to the API of UsbDkHelper.dll
+  (UsbDk, https://github.com/daynix/UsbDk). No UsbDk source or binary is included; the DLL is a
+  separate install on the host.
+- KernelSU (https://github.com/tiann/KernelSU, GPL-3.0) is not included. `exploit/ksu_stage/` and `ksu/` only drive a
+  `ksud` / KernelSU manager that the user installs themselves, or inspect images that it produced.
+- No vendor firmware, partition image, vendor binary or decompiled vendor code is included.
+
+The method was cross-checked against public work; none of their code is included:
+`R0rt1z2/lkpatcher` (GPL-3.0), `R0rt1z2/fenrir` (AGPL-3.0), `TheGammaSqueeze/mtk-lk-tools`,
+`liudaoziwa/pwnage24mtk`, `bkerler/mtkclient`, `shomykohai/penumbra` (AGPL-3.0), and the open-source
+`NEBUMTK` unlock tools (AGPL-3.0).

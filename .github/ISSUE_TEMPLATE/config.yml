@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: 免责声明（DISCLAIMER）
+    url: https://github.com/brinand/v2339fa-unlock-and-root/blob/main/DISCLAIMER.md
+    about: 操作前必读：数据清空、不可回锁、OTA 风险、无已验证救砖通道及免责条款。
+  - name: 防砖守则（docs/05-safety-rules.md）
+    url: https://github.com/brinand/v2339fa-unlock-and-root/blob/main/docs/05-safety-rules.md
+    about: 分区分级、三条红线、动手前清单、写入纪律与失败处置。

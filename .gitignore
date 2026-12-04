@@ -1,0 +1,15 @@
+# build outputs
+exploit/timer
+exploit/ksu_stage/ffskick
+tools/extract/target/
+__pycache__/
+*.pyc
+
+# everything derived from a device: backups, patched images, run logs, Ghidra projects.
+# None of it may be committed (vendor code, per-device data).
+out/
+*.img
+*.bin
+*.elf
+*.gpr
+*.rep/

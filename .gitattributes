@@ -1,0 +1,9 @@
+# auto-detect text files and normalise to LF in the repository
+* text=auto
+
+# these are copied to the phone as-is (mksh on Android chokes on CRLF): always LF in the checkout
+*.sh text eol=lf
+exploit/ksu_stage/** text eol=lf
+exploit/build.sh text eol=lf
+backup/*.sh text eol=lf
+*.py text eol=lf

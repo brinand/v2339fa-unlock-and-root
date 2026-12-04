@@ -1,0 +1,100 @@
+# CI：单元测试矩阵（Windows / Linux × Python 3.11–3.13）+ exploit 离线构建与校验。
+# 全部步骤都不接触设备；verify_s5.py 只做纯离线的模型 / 常量核对。
+
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+env:
+  PYTHONUTF8: "1"          # Windows runners default to cp1252; the test output is UTF-8
+
+concurrency:
+  group: ci-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  tests:
+    name: tests (${{ matrix.os }}, Python ${{ matrix.python-version }})
+    runs-on: ${{ matrix.os }}
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [ubuntu-latest, windows-latest]
+        python-version: ["3.11", "3.12", "3.13"]
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: ${{ matrix.python-version }}
+
+      - name: Install dependencies
+        run: pip install -r requirements.txt
+
+      - name: Unit tests
+        run: python -I tests/run_tests.py
+
+      - name: Repository hygiene checks
+        run: python -I tests/check_docs.py
+
+  exploit:
+    name: exploit build and offline verification
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install dependencies (verify_s5.py needs capstone + pyelftools)
+        run: pip install -r requirements.txt
+
+      # NDK r29：exploit/build.sh 头注释里的两个参考 sha256 是在 Windows 主机上用 r29 得到的。
+      # Linux 主机的编译产物是否与那两个值逐字节相同未验证过，因此下面的比较只打警告、不让 job 失败。
+      - name: Install Android NDK r29
+        run: |
+          curl -fsSL -o "$RUNNER_TEMP/ndk.zip" \
+            https://dl.google.com/android/repository/android-ndk-r29-linux.zip
+          unzip -q "$RUNNER_TEMP/ndk.zip" -d "$RUNNER_TEMP/ndk"
+          echo "NDK_ROOT=$RUNNER_TEMP/ndk/android-ndk-r29" >> "$GITHUB_ENV"
+
+      - name: Build exploit (exploit/build.sh)
+        run: bash exploit/build.sh "$NDK_ROOT"
+
+      # 与 build.sh 头注释里的参考值比较：不一致只打印警告（见上一步注释），不判失败。
+      - name: Compare artifact sha256 with reference values (warn only)
+        run: |
+          sha256sum exploit/timer exploit/ksu_stage/ffskick
+          check() {
+            got="$(sha256sum "$1" | cut -d' ' -f1)"
+            if [ "$got" != "$2" ]; then
+              echo "::warning title=sha256 mismatch::$1 = $got, build.sh header reference = $2 (cross-platform reproducibility with NDK r29 not verified)"
+            else
+              echo "sha256($1) matches the build.sh header reference"
+            fi
+          }
+          check exploit/timer \
+            0e114b33a936b2748837cbe942c6f0d09ffc7a3548000f5fdc305b03e1438373
+          check exploit/ksu_stage/ffskick \
+            6075e11166e14e517c3f17883bc76cbba4dbc515810500a53e7dfcb5d66e9b30
+
+      # verify_s5.py 只读 v6.1.57 源码里的 arch/arm64/kernel/pi/kaslr_early.c（核对其中的 KASLR 公式字符串）。
+      # 6.1.57 这种 stable 点版本标签在 gregkh/linux（Linus 的树只有 v6.1 这种主线标签），所以直接取这一个文件。
+      - name: Fetch the v6.1.57 kaslr_early.c used by verify_s5.py
+        run: |
+          mkdir -p "$RUNNER_TEMP/linux-src/arch/arm64/kernel/pi"
+          curl -fsSL -o "$RUNNER_TEMP/linux-src/arch/arm64/kernel/pi/kaslr_early.c" \
+            https://raw.githubusercontent.com/gregkh/linux/v6.1.57/arch/arm64/kernel/pi/kaslr_early.c
+
+      # verify_s5.py <timer.c> <candidate binary>：期望最后一行是 RESULT: ALL CHECKS PASS，退出码 0。
+      - name: verify_s5 offline closed-loop check
+        run: |
+          LINUX_SRC="$RUNNER_TEMP/linux-src" \
+            python -I exploit/verify/verify_s5.py exploit/timer.c exploit/timer

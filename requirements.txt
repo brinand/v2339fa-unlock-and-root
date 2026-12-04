@@ -1,0 +1,18 @@
+# Python 依赖（pip install -r requirements.txt）。不钉版本：脚本只用基础 API，
+# CI 矩阵（Python 3.11–3.13）与本地 3.14 均可安装。
+
+# unicorn —— lk/ 的 Unicorn 仿真：pl_verify_emu.py、b2_verify_emu.py、lk_handler_emu.py、
+#            pl_emu_*.py、b2_trace.py（模块级 `from unicorn import ...`）
+unicorn
+
+# capstone —— lk/ 的交叉引用工具（lk_bxref.py、bin_xref.py、lk_find_base.py、lk_strxref.py）；
+#             exploit/ 的反汇编（exploit/derive/、exploit/analysis/、exploit/verify/verify_s5.py 经 u64_consts.py）
+capstone
+
+# pyelftools —— exploit/ 的 ELF 解析：exploit/derive/、exploit/analysis/、
+#               exploit/verify/（verify_s5.py、u64_consts.py 都 `from elftools.elf.elffile import ELFFile`）
+pyelftools
+
+# lz4 —— ksu/ 的 ramdisk 工具（ksu_ramdisk_list.py / ksu_ramdisk_extract.py 用 lz4.frame / lz4.block）；
+#        tests/test_ksu_tools.py 在缺这个包时跳过相关用例
+lz4
